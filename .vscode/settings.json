@@ -1,0 +1,28 @@
+{
+  "sqltools.connections": [
+    {
+      "ssh": "Disabled",
+      "previewLimit": 50,
+      "server": "pg8001.site4now.net",
+      "port": 6432,
+      "driver": "PostgreSQL",
+      "name": "mastDB",
+      "group": "Servers",
+      "database": "db_aaa9d7_mastdb",
+      "username": "aaa9d7_mastdb",
+      "password": "Fasweb@2024"
+    },
+    {
+      "ssh": "Disabled",
+      "previewLimit": 50,
+      "server": "pg8001.site4now.net",
+      "port": 6432,
+      "driver": "PostgreSQL",
+      "name": "courier",
+      "group": "Servers",
+      "database": "db_aaa9d7_courier",
+      "username": "aaa9d7_courier",
+      "password": "Fasweb@2024"
+    }
+  ]
+}
